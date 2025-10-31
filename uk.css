@@ -1,0 +1,52 @@
+body{
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    min-height: 100vh;
+    gap: 20px;
+    color: white;
+}
+
+#display{
+    width: 100px;
+    height: 60px;
+    background: #2e2e3e;
+    border: none;
+    border-radius: 10px;
+    font-size: 2em;
+    color: white;
+    text-align: right;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,70px);
+    gap: 10px;
+}
+button{
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    size: 180px;
+}
+.calculate{
+    background: #1e1e;
+    padding: 220px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+
+    
+
+}
+button:nth-child(1){background: f44336;color:red;}
+button:nth-child(2){background: #ff9800;color: red;}
+button:nth-child(3),button:nth-child(4),button:nth-child(8),button:nth-child(12)
+button:nth-child(16){background: #4cafef;color: red;}
+.equal{background: #2e2e3e;color: red;}

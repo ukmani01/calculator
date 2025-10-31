@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <link rel="stylesheet" href="uk.css">
+    </head>
+    <body>
+        <div class="calculate">
+            <input type="text" id="display" readonly>
+            <div class="buttons">
+                <button onclick="cleardisplay()">C</button>
+                <button onclick="deleteche()">del</button>
+                <button onclick="appendvalu('%')">%</button>
+                <button onclick="appendvalu('/')">-</button>
+                <button onclick="appendvalu('7')">7</button>
+                
+                <button onclick="appendvalu('8')">8</button>
+                <button onclick="appendvalu('9')">9</button>
+                <button onclick="appendvalu('*')">*</button>
+                <button onclick="appendvalu('4')">4</button>
+                <button onclick="appendvalu('5')">5</button>
+                <button onclick="appendvalu('6')">6</button>
+                <button onclick="appendvalu('-')">_</button>
+                <button onclick="appendvalu('1')">1</button>
+                <button onclick="appendvalu('2')">2</button>
+                <button onclick="appendvalu('3')">3</button>
+                <button onclick="appendvalu('+')">+</button>
+                <button onclick="appendvalu('0')">0</button>
+                <button onclick="appendvalu('.')">.</button>
+                <button id="equal" onclick="calculate()">=</button>
+            </div>
+        </div>
+        <div id="history">
+        <h2>history</h2>
+        <ul id="historyList"></ul>
+        </div>
+        <script src="uk.js">
+
+
+
+
+
+
+
+
+        </script>
+    </body>
+</html>
